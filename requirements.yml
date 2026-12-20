@@ -1,0 +1,10 @@
+---
+
+collections:
+  - name: community.general
+  - name: community.mysql
+  - name: icinga.icinga
+
+roles:
+  - name: geerlingguy.mysql
+  - name: geerlingguy.apache
