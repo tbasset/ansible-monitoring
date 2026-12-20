@@ -43,7 +43,7 @@ Pour superviser les hôtes gérés par Foreman, combiner les inventaires :
 
 ## Inventaire
 
-- `inventory/opn/` et `inventory/lab5/` : environnements de lab.
+- `inventory/opn/` : environnement de lab.
 - Les stanzas des groupes `tfm_*` sont conservées : les host_vars des hôtes
   `mon-*` référencent `groups['tfm_app']`, `groups['tfm_db']`, ... pour générer
   les configurations Icinga2 des hôtes de la plateforme Foreman.
